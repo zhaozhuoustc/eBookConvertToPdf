@@ -1,0 +1,7 @@
+customtkinter
+EbookLib
+xhtml2pdf
+beautifulsoup4
+mobi
+pyinstaller
+Pillow
